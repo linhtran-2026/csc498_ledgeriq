@@ -1,0 +1,17 @@
+date,description,amount,category,type
+2024-01-15,Monthly Salary,5000,Salary,income
+2024-01-16,Grocery Shopping at Whole Foods,150.50,Food,expense
+2024-01-17,Electric Bill Payment,85.75,Utilities,expense
+2024-01-18,Freelance Project Payment,1200,Freelance,income
+2024-01-19,Gas Station,45.00,Transportation,expense
+2024-01-20,Restaurant Dinner,75.25,Food,expense
+2024-01-21,Internet Bill,60.00,Utilities,expense
+2024-01-22,Coffee Shop,12.50,Food,expense
+2024-01-23,Investment Dividend,250,Investment,income
+2024-01-24,Gym Membership,50.00,Health,expense
+2024-01-25,Online Shopping,125.99,Shopping,expense
+2024-01-26,Bonus Payment,800,Salary,income
+2024-01-27,Phone Bill,45.00,Utilities,expense
+2024-01-28,Movie Tickets,30.00,Entertainment,expense
+2024-01-29,Grocery Shopping,89.50,Food,expense
+2024-01-30,Consulting Fee,500,Freelance,income

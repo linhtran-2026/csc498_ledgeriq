@@ -1,0 +1,67 @@
+date,description,amount,category,type
+2026-01-01,Monthly Salary,4800.00,Salary,income
+2026-01-15,Side Income,400.00,Freelance,income
+2026-01-03,Rent Payment,1500.00,Housing,expense
+2026-01-05,Grocery Shopping,240.00,Food,expense
+2026-01-07,Electric Bill,95.00,Utilities,expense
+2026-01-08,Internet Bill,65.00,Utilities,expense
+2026-01-09,Gas Station,55.00,Transportation,expense
+2026-01-10,Coffee Shop,35.00,Food,expense
+2026-01-11,Gym Membership,50.00,Health,expense
+2026-01-13,Phone Bill,70.00,Utilities,expense
+2026-01-14,Streaming Services,35.00,Entertainment,expense
+2026-01-15,Grocery Shopping,185.00,Food,expense
+2026-01-17,Restaurant Dinner,90.00,Dining Out,expense
+2026-01-19,Clothing,120.00,Shopping,expense
+2026-01-21,Pharmacy,45.00,Health,expense
+2026-01-22,Grocery Shopping,160.00,Food,expense
+2026-01-24,Uber Rides,55.00,Transportation,expense
+2026-01-25,Online Shopping,80.00,Shopping,expense
+2026-01-27,Movie Night,40.00,Entertainment,expense
+2026-01-28,Lunch,30.00,Food,expense
+2026-01-29,Car Insurance,150.00,Insurance,expense
+2026-01-30,Miscellaneous,75.00,Other,expense
+2026-02-01,Monthly Salary,4800.00,Salary,income
+2026-02-14,Side Income,400.00,Freelance,income
+2026-02-03,Rent Payment,1500.00,Housing,expense
+2026-02-04,Grocery Shopping,225.00,Food,expense
+2026-02-06,Electric Bill,90.00,Utilities,expense
+2026-02-07,Internet Bill,65.00,Utilities,expense
+2026-02-08,Gas Station,58.00,Transportation,expense
+2026-02-09,Coffee Shop,32.00,Food,expense
+2026-02-10,Gym Membership,50.00,Health,expense
+2026-02-12,Phone Bill,70.00,Utilities,expense
+2026-02-13,Streaming Services,35.00,Entertainment,expense
+2026-02-14,Grocery Shopping,190.00,Food,expense
+2026-02-15,Restaurant Dinner,85.00,Dining Out,expense
+2026-02-17,Clothing,110.00,Shopping,expense
+2026-02-18,Pharmacy,38.00,Health,expense
+2026-02-19,Grocery Shopping,170.00,Food,expense
+2026-02-20,Uber Rides,60.00,Transportation,expense
+2026-02-21,Online Shopping,95.00,Shopping,expense
+2026-02-23,Movie Night,42.00,Entertainment,expense
+2026-02-24,Lunch,28.00,Food,expense
+2026-02-26,Car Insurance,150.00,Insurance,expense
+2026-02-27,Miscellaneous,82.00,Other,expense
+2026-03-01,Monthly Salary,4800.00,Salary,income
+2026-03-18,Side Income,400.00,Freelance,income
+2026-03-03,Rent Payment,1500.00,Housing,expense
+2026-03-04,Grocery Shopping,235.00,Food,expense
+2026-03-06,Electric Bill,100.00,Utilities,expense
+2026-03-07,Internet Bill,65.00,Utilities,expense
+2026-03-08,Gas Station,52.00,Transportation,expense
+2026-03-09,Coffee Shop,38.00,Food,expense
+2026-03-10,Gym Membership,50.00,Health,expense
+2026-03-12,Phone Bill,70.00,Utilities,expense
+2026-03-13,Streaming Services,35.00,Entertainment,expense
+2026-03-14,Grocery Shopping,195.00,Food,expense
+2026-03-15,Restaurant Dinner,88.00,Dining Out,expense
+2026-03-17,Clothing,115.00,Shopping,expense
+2026-03-18,Pharmacy,42.00,Health,expense
+2026-03-19,Grocery Shopping,165.00,Food,expense
+2026-03-21,Uber Rides,50.00,Transportation,expense
+2026-03-22,Online Shopping,88.00,Shopping,expense
+2026-03-24,Movie Night,38.00,Entertainment,expense
+2026-03-25,Lunch,30.00,Food,expense
+2026-03-27,Car Insurance,150.00,Insurance,expense
+2026-03-29,Miscellaneous,69.00,Other,expense

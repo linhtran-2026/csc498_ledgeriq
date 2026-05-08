@@ -1,0 +1,73 @@
+date,description,amount,category,type
+2026-01-01,Monthly Salary,4200.00,Salary,income
+2026-01-03,Rent Payment,1800.00,Housing,expense
+2026-01-05,Grocery Shopping,320.00,Food,expense
+2026-01-06,Restaurant - Nobu,185.00,Dining Out,expense
+2026-01-07,Uber Rides,95.00,Transportation,expense
+2026-01-08,Electric Bill,110.00,Utilities,expense
+2026-01-09,Internet Bill,75.00,Utilities,expense
+2026-01-10,Clothing Haul - Zara,430.00,Shopping,expense
+2026-01-11,Coffee Shop,45.00,Food,expense
+2026-01-12,Gym Membership,80.00,Health,expense
+2026-01-13,Streaming Services,55.00,Entertainment,expense
+2026-01-14,Bar Tab - Friday Night,210.00,Dining Out,expense
+2026-01-15,Phone Bill,85.00,Utilities,expense
+2026-01-16,Online Shopping - Amazon,320.00,Shopping,expense
+2026-01-17,Gas Station,60.00,Transportation,expense
+2026-01-18,Sushi Dinner,95.00,Dining Out,expense
+2026-01-19,New Shoes - Nike,180.00,Shopping,expense
+2026-01-20,Concert Tickets,150.00,Entertainment,expense
+2026-01-21,Grocery Shopping,195.00,Food,expense
+2026-01-22,Spa Day,220.00,Health,expense
+2026-01-23,Cocktail Bar,130.00,Dining Out,expense
+2026-01-25,Impulse Buy - Electronics,480.00,Shopping,expense
+2026-01-28,Late Night Takeout,85.00,Dining Out,expense
+2026-01-30,Overdraft Fee,35.00,Fees,expense
+2026-02-01,Monthly Salary,4200.00,Salary,income
+2026-02-02,Rent Payment,1800.00,Housing,expense
+2026-02-03,Grocery Shopping,290.00,Food,expense
+2026-02-04,Valentine Dinner,260.00,Dining Out,expense
+2026-02-05,Uber Rides,110.00,Transportation,expense
+2026-02-06,Electric Bill,105.00,Utilities,expense
+2026-02-07,Internet Bill,75.00,Utilities,expense
+2026-02-08,Clothing - New Outfit,380.00,Shopping,expense
+2026-02-09,Coffee Shop,50.00,Food,expense
+2026-02-10,Gym Membership,80.00,Health,expense
+2026-02-11,Streaming Services,55.00,Entertainment,expense
+2026-02-12,Night Out,290.00,Dining Out,expense
+2026-02-13,Phone Bill,85.00,Utilities,expense
+2026-02-14,Online Shopping - Gifts,410.00,Shopping,expense
+2026-02-15,Gas Station,65.00,Transportation,expense
+2026-02-16,Brunch,75.00,Dining Out,expense
+2026-02-17,Shoes - Adidas,160.00,Shopping,expense
+2026-02-18,Movie + Drinks,90.00,Entertainment,expense
+2026-02-19,Grocery Shopping,215.00,Food,expense
+2026-02-20,Massage,150.00,Health,expense
+2026-02-22,Happy Hour,120.00,Dining Out,expense
+2026-02-24,Impulse Buy - Headphones,320.00,Shopping,expense
+2026-02-26,Late Night Delivery,70.00,Dining Out,expense
+2026-02-28,Overdraft Fee,35.00,Fees,expense
+2026-03-01,Monthly Salary,4200.00,Salary,income
+2026-03-02,Rent Payment,1800.00,Housing,expense
+2026-03-03,Grocery Shopping,310.00,Food,expense
+2026-03-04,Restaurant - Steakhouse,220.00,Dining Out,expense
+2026-03-05,Uber Rides,100.00,Transportation,expense
+2026-03-06,Electric Bill,115.00,Utilities,expense
+2026-03-07,Internet Bill,75.00,Utilities,expense
+2026-03-08,Spring Wardrobe,560.00,Shopping,expense
+2026-03-09,Coffee Shop,48.00,Food,expense
+2026-03-10,Gym Membership,80.00,Health,expense
+2026-03-11,Streaming Services,55.00,Entertainment,expense
+2026-03-12,Bar Night,175.00,Dining Out,expense
+2026-03-13,Phone Bill,85.00,Utilities,expense
+2026-03-14,Online Shopping - Random,370.00,Shopping,expense
+2026-03-15,Gas Station,62.00,Transportation,expense
+2026-03-16,Dim Sum Brunch,80.00,Dining Out,expense
+2026-03-17,Sneakers,200.00,Shopping,expense
+2026-03-18,Comedy Show Tickets,120.00,Entertainment,expense
+2026-03-19,Grocery Shopping,230.00,Food,expense
+2026-03-20,Facial Treatment,180.00,Health,expense
+2026-03-22,Cocktails with Friends,145.00,Dining Out,expense
+2026-03-24,New Gadget,440.00,Shopping,expense
+2026-03-27,Late Night Pizza,55.00,Dining Out,expense
+2026-03-30,Overdraft Fee,35.00,Fees,expense
